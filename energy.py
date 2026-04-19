@@ -11,7 +11,7 @@ from datetime import datetime, date
 app = Flask(__name__)
 
 # 🔌 CONFIGURATION
-DEFAULT_PORT = 'COM14'
+DEFAULT_PORT = 'COM05'
 BAUD_RATE = 9600
 LOG_FILE = os.path.join(os.path.dirname(__file__), 'energy_log.json')
 
